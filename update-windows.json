@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.3",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.3.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.4/SamsungFirmwareDownloaderWindows-v1.3.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.4",
-  "notes": "- Added firmware BIT detection and downgrade availability display for history versions.\n- Added one-click Download Mode entry via Samsung USB AT command.\n- Fixed completion/decrypt/extract dialogs appearing at the top-left after minimized downloads."
+  "version": "v1.4",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.4.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.4/SamsungFirmwareDownloaderWindows-v1.4.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.4",
+  "notes": "- Added estimated remaining download time.\n- Improved download speed, retry cancellation, and multi-thread progress reporting.\n- Fixed window border artifacts when running multiple instances or using DPI scaling.\n- Optimized the download status card and pause/cancel button layout."
 }
