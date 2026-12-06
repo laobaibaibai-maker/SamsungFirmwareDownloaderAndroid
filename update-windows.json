@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.4",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.4.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.4/SamsungFirmwareDownloaderWindows-v1.4.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.4",
-  "notes": "- Added estimated remaining download time.\n- Improved download speed, retry cancellation, and multi-thread progress reporting.\n- Fixed window border artifacts when running multiple instances or using DPI scaling.\n- Optimized the download status card and pause/cancel button layout."
+  "version": "v1.5",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5/SamsungFirmwareDownloaderWindows-v1.5.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5",
+  "notes": "- Fixed UI being cut off on small screens or at 125%/150% display scaling; left and right cards now scroll internally when the window is short.\n- FUS 401 re-authentication is now limited to one retry instead of retrying indefinitely; error responses are released immediately.\n- Download resumes now verify the Content-Range start offset before appending.\n- Multi-thread downloads can be paused and resumed without restarting from zero; each part is validated and retried individually."
 }
