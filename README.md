@@ -1,107 +1,137 @@
-# 三星固件下载工具发布页
+<div align="center">
 
-这是“三星固件下载工具”的公开发布页。
+# 三星固件下载工具
 
-本仓库仅用于：
+**填型号和地区码，查到官方最新固件，下载、解密、解压一次做完。**
 
-- 发布 Android APK
-- 发布 Windows EXE
-- 提供 Android / Windows 在线更新检测入口
-- 展示使用说明
-- 展示免责声明
+Android 与 Windows 双端 · 免登录 · 不用开电脑也能给手机下固件
 
-本仓库不包含应用源码、构建脚本、签名密钥或内部实现文件。
+[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#下载)
+[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#下载)
+
+<img src="docs/screenshots/android-home.png" width="30%" />&nbsp;
+<img src="docs/screenshots/android-download.png" width="30%" />&nbsp;
+<img src="docs/screenshots/android-info.png" width="30%" />
+
+</div>
+
+---
+
+## 这是什么
+
+一个查固件、下固件的小工具。输入手机型号和地区码，它把三星官方服务器上对应的固件找出来——版本号、文件大小、Android 版本、安全补丁、官方中文更新日志——然后下载、解密、解压，最后交给你一个可以直接刷机的 ZIP。
+
+Android 版装在手机上，随时随地能下，不用守着一台开着的电脑；Windows 版在电脑上操作，窗口更大，还带一键进入刷机模式。
+
+两端都免登录、免注册、不收集任何数据。
+
+## 能做什么
+
+**查固件**
+
+- 按型号 + 地区码查当前最新版本，比如 `SM-S9380` + `CHC`
+- 历史版本列表，一个机型能列出全部历史固件
+- 每个版本标注 **BIT 位**和**可否降级**，判断能不能回退时不用再翻资料
+- 固件详情：版本号、文件名、大小、Android 版本、安全补丁日期、三星官方更新日志
+
+**下固件**
+
+- 断点续传，网络断了、切后台了、关屏了都能接着下
+- 暂停 / 继续 / 取消，主界面和通知栏都能操作
+- 实时进度、速度、预计剩余时间
+- 可选多线程下载（2 / 4 / 6 / 8 连接，默认关闭，服务器不支持时自动回退单线程）
+- 下载完成后自动解密，得到一个可用的 ZIP
+- 需要时可以接着解压，直接拿到刷机文件
+
+**其他**
+
+- **固件更新提醒**：后台定时监控指定型号，三星上传新固件就推通知
+- 9 套主题配色，跟随系统深浅色
+- 应用内检查更新，发现新版直接跳转下载
+
+## 界面
+
+<div align="center">
+<img src="docs/screenshots/android-history.png" width="30%" />&nbsp;
+<img src="docs/screenshots/android-about.png" width="30%" />
+</div>
+
+左边是历史版本：一个机型 24 个版本，每个都带 BIT 和能不能降级；右边是关于页，版本、作者、免责声明和更新记录都在里面。
+
+Android 版界面跟随三星 One UI 风格，型号和地区码有浏览器式的历史记录，点一下就能选上次查过的。
+
+## 怎么用
+
+**Android**
+
+1. 填型号（如 `SM-S9380`）和地区码（如 `CHC`）
+2. 点「检查更新」，版本号自动填入，下方显示这个固件的详细信息
+3. 点「下载固件」，选一个保存目录，开下
+4. 下完自动解密，弹窗问要不要顺手解压
+
+**Windows**
+
+<img src="docs/screenshots/windows.png" width="88%" />
+
+流程一样。左侧是日志，右下角是下载进度；多线程、自动解密、自动解压都有开关。v1.5 起多了一个「进入刷机模式」按钮，省掉手按音量键那一步。
 
 ## 下载
 
-请前往 GitHub Releases 下载最新版：
+到 [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases) 下最新版：
 
-https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/latest
+| 平台 | 文件 | 大小 |
+| --- | --- | --- |
+| Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.1.exe` | 2.4 MB |
 
-当前发布内容：
+Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
-```text
-Android: SamsungFirmwareDownloaderAndroid-v0.1.4.apk
-Windows: SamsungFirmwareDownloaderWindows-v1.3.exe
-```
+## 几个说明
 
-## Android v0.1.4 更新日志
+- **保存位置自己选**：Android 端用系统文件选择器指定文件夹，不用申请全盘存储权限。
+- **解压需要目录授权**：只下载不解压的话选好目录就能用；要解压得给这个目录的访问权。
+- **建议允许通知**：不然下载进度、固件更新提醒都看不到。
+- **应用内更新**：读取本仓库的 `update-android.json` 和 `update-windows.json`，发现新版会引导到 Releases 手动下载安装（系统不允许静默安装）。
 
-- 监控更新发现新版本后会自动拉取固件详情。
-- 加入版本 BIT 检测，历史版本可显示对应 BIT。
-- 加入版本可否降级判断，辅助判断历史固件可刷性。
+## 更新记录
 
-## Android v0.1.3 更新日志
+### Android v0.1.5
 
-- 新增固件更新提醒：支持在后台定时监控指定型号和地区。
-- 固件提醒支持开关、型号、地区、自定义检测间隔和上次检测时间显示。
-- 检查应用更新按键布局优化。
-- 新增启动时自动检查应用更新：每天最多自动检查一次，只有发现新版才弹窗提醒。
-- 检测到新固件时，App 前台显示应用内弹窗；App 后台继续显示系统状态栏通知。
-- 输入框历史记录改为浏览器式弹窗：点击型号/地区输入框时显示对应历史。
-- 历史弹窗支持主题适配、窄宽度显示、清空历史、单条删除。
-- 修复历史记录清空和单条 `×` 删除失效问题。
-- 优化启动页与 App 图标。
-- 优化首页首卡布局：主题入口移动到标题右上角，状态信息单独显示。
-- 优化多线程设置布局：开关缩小、与“多线程下载”标题水平对齐，并跟随当前主题配色。
-- 多线程下载改为默认关闭，用户手动开启后才使用 Ketch 库进行多连接下载。
-- 优化固件下载写入性能，减少频繁 flush 带来的速度损耗。
-- 支持多线程开关和 2 / 4 / 6 / 8 连接数选择。
-- 修复 Ketch 多线程暂停/继续状态恢复逻辑。
-- 修复暂停/取消时 `Socket closed` 被误判为多线程失败回退的问题。
-- 优化多线程下载速度统计，继续下载时只统计本轮新增数据，避免速度虚高。
-- 优化部分固件下载兼容：BinaryInform 文件名字段兼容 `BINARY_FILE_NAME`、`BINARY_FILENAME`、`FILE_NAME`、`FILENAME`，并支持从 `MODEL_PATH` 兜底解析文件名。
-- 当三星只返回固件版本但未提供下载包信息时，改为明确提示“未提供下载包”，不再误导为缺少固件名。
-- 修复取消下载时第一次残留文件清理可能失败的问题：取消后等待下载线程退出、文件句柄释放后再统一清理。
-- 取消下载或任务失败后自动重置下载/解密进度和状态。
+- 增加下载预计剩余时间，主界面与通知同步显示
+- 修复重复下载任务及 Activity 重建后的状态恢复
+- 下载完全使用 SAF，移除所有文件访问权限
+- 加强暂停、断点续传和解密临时文件清理
+- 修复安卓端误识别 PC 版更新的问题
 
-## Windows v1.3 更新日志
+### Android v0.1.4
 
-- 加入版本 BIT 检测，历史版本可显示对应 BIT。
-- 加入版本可否降级判断，辅助判断历史固件可刷性。
-- 增加一键进入刷机模式按钮，通过三星 USB AT 指令进入刷机模式。
-- 修复下载时最小化，完成后恢复窗口时解密、解压、完成弹窗异常出现在显示器左上角的问题。
+- 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
+- 加入版本 BIT 检测，历史版本显示对应 BIT
+- 加入版本可否降级判断，辅助判断历史固件可刷性
 
-## Windows v1.2 更新日志
+### Windows v1.5.1
 
-- 移除旧 Python/PyInstaller 后端，改为主程序内置纯 C# 固件引擎。
-- 修复下载会话与断点续传逻辑，BinaryInit 与文件下载复用同一个 FUS 会话。
-- 修复更新日志解析，只显示当前固件版本日志，不再混入历史版本。
-- 优化暂停/取消响应，会立即中断当前下载请求。
-- 优化自动解密：已存在的 ZIP 会在解密成功后安全替换，不再直接报错。
-- 增加可选多线程下载，支持选择 2 / 4 / 6 / 8 个 Range 连接；默认关闭以保持稳定。
-- 优化最新版本与历史版本识别，优先使用三星 SmartHistory，获取不到时再回退到 version.xml。
+- 修复窗口边缘 1px 深色线（原先跟随系统主题，多窗口时显得过重）
+- 边框颜色改为跟随窗口背景，标题栏跟随深色主题
+- 高 DPI 原生渲染（PerMonitorV2），文字和控件不再被位图拉伸
+- 进度条在低进度时不再缩成一个点，也不会被卡片裁切
 
-## Android 在线更新说明
+### Windows v1.5
 
-Android 应用内“检查应用更新”会访问本仓库的 GitHub Releases 信息：
-
-```text
-https://api.github.com/repos/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/latest
-```
-
-当发现新版本时，应用会引导用户打开下载链接并手动安装 APK。
-
-Android 系统不允许普通应用静默安装 APK，用户需要在系统安装界面确认安装。
-
-## Windows 在线更新说明
-
-Windows 程序内“检查应用更新”会优先访问本仓库根目录的更新清单：
-
-```text
-https://raw.githubusercontent.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/main/update-windows.json
-```
-
-当发现新版本时，程序会引导用户打开下载链接并手动下载 EXE。
+- 加入版本 BIT 检测与可否降级判断
+- 增加一键进入刷机模式按钮
+- 修复最小化后完成时，解密/解压/完成弹窗跑到屏幕左上角的问题
 
 ## 适用范围
 
 本工具仅用于查询和下载公开可获取的三星官方固件资源。
 
-请勿将本工具用于任何违法、侵权、绕过授权或破坏设备安全机制的用途。
+请勿用于任何违法、侵权、绕过授权或破坏设备安全机制的用途。刷机有风险，因使用本工具造成的设备故障、数据丢失由使用者自行承担。
 
-## 免责声明
+完整条款见 [DISCLAIMER.md](DISCLAIMER.md)。
 
-使用前请阅读：
+## 致谢
 
-[DISCLAIMER.md](DISCLAIMER.md)
+固件查询与下载的思路来自开源项目 **Samloader**（GPL-3.0），Android 端为原生重写实现。
