@@ -6,14 +6,16 @@
 
 Android 与 Windows 双端 · 免登录 · 不用开电脑也能给手机下固件
 
+**简体中文** · [English](README_EN.md)
+
 [![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#下载)
 [![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#下载)
 
-<img src="docs/screenshots/android-home.png" width="30%" />&nbsp;
-<img src="docs/screenshots/android-download.png" width="30%" />&nbsp;
-<img src="docs/screenshots/android-info.png" width="30%" />
+<p>
+<img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
+</p>
 
 </div>
 
@@ -50,17 +52,6 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 - **固件更新提醒**：后台定时监控指定型号，三星上传新固件就推通知
 - 9 套主题配色，跟随系统深浅色
 - 应用内检查更新，发现新版直接跳转下载
-
-## 界面
-
-<div align="center">
-<img src="docs/screenshots/android-history.png" width="30%" />&nbsp;
-<img src="docs/screenshots/android-about.png" width="30%" />
-</div>
-
-左边是历史版本：一个机型 24 个版本，每个都带 BIT 和能不能降级；右边是关于页，版本、作者、免责声明和更新记录都在里面。
-
-Android 版界面跟随三星 One UI 风格，型号和地区码有浏览器式的历史记录，点一下就能选上次查过的。
 
 ## 怎么用
 

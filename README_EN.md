@@ -1,0 +1,128 @@
+<div align="center">
+
+# Samsung Firmware Downloader
+
+**Enter a model and region code, get the latest official firmware — download, decrypt and extract in one go.**
+
+Android and Windows · no account needed · download firmware without a PC
+
+[简体中文](README.md) · **English**
+
+[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#download)
+[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#download)
+
+<p>
+<img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
+</p>
+
+</div>
+
+---
+
+## What it is
+
+A small tool for finding and downloading firmware. You type your phone's model and region code; it looks up the matching package on Samsung's servers — version, file size, Android version, security patch level, official changelog — then downloads it, decrypts it and extracts it, leaving you with a ZIP you can flash straight away.
+
+The Android build runs on the phone itself, so you don't need to keep a PC switched on. The Windows build gives you a bigger window and a one-click button to boot into download mode.
+
+Neither build requires an account, and neither collects any data.
+
+## What it does
+
+**Finding firmware**
+
+- Look up the current release by model + region code, e.g. `SM-S9380` + `CHC`
+- Full history list — every published build for that model
+- Each build is tagged with its **BIT** and whether it can be **downgraded**, so you know if a rollback is possible without digging through forums
+- Firmware details: version, file name, size, Android version, security patch date, official Samsung changelog
+
+**Downloading firmware**
+
+- Resumable — survives a dropped connection, backgrounding the app, or the screen turning off
+- Pause / resume / cancel, from the app and from the notification
+- Live progress, speed and time remaining
+- Optional multi-threaded download (2 / 4 / 6 / 8 connections, off by default, falls back to a single connection automatically)
+- Decrypts automatically when the download finishes, producing a usable ZIP
+- Extract afterwards if you want the flashable files right away
+
+**Everything else**
+
+- **Firmware alerts**: watch a model in the background and get a notification when Samsung publishes a new build
+- 9 theme colours, follows the system light/dark setting
+- In-app update check that takes you to the download page
+
+## How to use
+
+**Android**
+
+1. Enter the model (e.g. `SM-S9380`) and region code (e.g. `CHC`)
+2. Tap **Check for update** — the version fills in and the firmware details appear below
+3. Tap **Download** and pick a folder
+4. It decrypts automatically when finished, then asks whether to extract
+
+**Windows**
+
+<img src="docs/screenshots/windows.png" width="88%" />
+
+Same flow. Log on the left, download progress in the bottom-right corner; multi-threading, auto-decrypt and auto-extract each have a switch. Since v1.5 there is also a **Reboot to download mode** button, so you don't have to hold the volume keys.
+
+## Download
+
+Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases):
+
+| Platform | File | Size |
+| --- | --- | --- |
+| Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.1.exe` | 2.4 MB |
+
+On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
+
+## Notes
+
+- **You choose where files go.** The Android build uses the system file picker, so it never asks for full storage access.
+- **Extraction needs folder access.** Downloading alone works with any folder you pick; extracting requires granting access to that folder.
+- **Allow notifications** if you want to see download progress and firmware alerts.
+- **In-app updates** read `update-android.json` and `update-windows.json` from this repository and send you to Releases. Neither platform allows silent installation, so you confirm the install yourself.
+
+## Changelog
+
+### Android v0.1.5
+
+- Added estimated time remaining, shown in the app and the notification
+- Fixed duplicate download tasks and state restore after Activity recreation
+- Downloads now use SAF exclusively; all storage permissions removed
+- Hardened pause, resume and temp-file cleanup during decryption
+- Fixed the Android build picking up Windows updates
+
+### Android v0.1.4
+
+- New versions found by the monitor now fetch firmware details up front
+- Added BIT detection, shown in the history list
+- Added a downgrade-possible indicator for each build
+
+### Windows v1.5.1
+
+- Fixed the 1px dark line around the window edge (it followed the system theme and looked heavy with several windows open)
+- Border colour now follows the window background; the title bar follows the dark theme
+- Native high-DPI rendering (PerMonitorV2) — text and controls are no longer bitmap-stretched
+- The progress bar no longer collapses into a dot at low percentages and is no longer clipped by its card
+
+### Windows v1.5
+
+- Added BIT detection and downgrade-possible indicators
+- Added a one-click reboot-to-download-mode button
+- Fixed decrypt/extract/completion dialogs appearing in the top-left corner after minimising
+
+## Scope
+
+This tool is only meant for looking up and downloading publicly available Samsung firmware.
+
+Do not use it for anything unlawful, infringing, licence-bypassing or that weakens a device's security model. Flashing carries risk; any device damage or data loss is your own responsibility.
+
+Full terms: [DISCLAIMER.md](DISCLAIMER.md).
+
+## Credits
+
+The approach to firmware lookup and download comes from the open-source **Samloader** project (GPL-3.0). The Android build is a native reimplementation.
