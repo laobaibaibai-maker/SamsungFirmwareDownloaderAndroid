@@ -75,7 +75,7 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.1.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.2.exe` | 2.4 MB |
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -101,6 +101,12 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
 - 加入版本 BIT 检测，历史版本显示对应 BIT
 - 加入版本可否降级判断，辅助判断历史固件可刷性
+
+### Windows v1.5.2
+
+- 布局回到 v1.3 骨架：左右卡片改回 Dock.Fill，去掉卡片内滚动容器，缩放窗口时不再出现控件重叠、进度条被盖住
+- 顶部「语言 / 主题 / 关于」按钮改用表格布局居中，任何缩放比例下都不会掉到卡片边缘被裁
+- DPI 缩放改为增量应用，窗口拖到不同 DPI 的显示器不会越放越大
 
 ### Windows v1.5.1
 
