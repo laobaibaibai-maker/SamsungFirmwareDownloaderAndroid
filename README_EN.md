@@ -75,7 +75,7 @@ Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/Sams
 | Platform | File | Size |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.3.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.4.exe` | 2.4 MB |
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -101,6 +101,13 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - New versions found by the monitor now fetch firmware details up front
 - Added BIT detection, shown in the history list
 - Added a downgrade-possible indicator for each build
+
+### Windows v1.5.4
+
+- Every retry after an interruption is now written to the log: "Download interrupted, retry 3/12: reason" for single-thread, "Part 5 interrupted, retry 2/3: reason" for multi-thread
+- The status line shows "Retrying 3/12" while a retry is in progress
+- After a download finishes or fails, a summary line reports how many retries happened in total
+- When retries are exhausted the error message carries the count, and the log is mirrored to %LOCALAPPDATA%\LaobaiSamloader\Logs\latest.log
 
 ### Windows v1.5.3
 
