@@ -75,7 +75,7 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.2.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.3.exe` | 2.4 MB |
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -101,6 +101,11 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
 - 加入版本 BIT 检测，历史版本显示对应 BIT
 - 加入版本可否降级判断，辅助判断历史固件可刷性
+
+### Windows v1.5.3
+
+- 窗口标题的版本号改为跟随程序内部版本常量生成，不再硬编码，以后升版本不会出现标题和实际版本不一致
+- 关于对话框的应用名与版本同样动态生成，英文界面下正确显示英文名
 
 ### Windows v1.5.2
 
