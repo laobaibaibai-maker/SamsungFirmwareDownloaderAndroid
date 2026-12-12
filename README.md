@@ -75,7 +75,7 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.3.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.4.exe` | 2.4 MB |
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -101,6 +101,13 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
 - 加入版本 BIT 检测，历史版本显示对应 BIT
 - 加入版本可否降级判断，辅助判断历史固件可刷性
+
+### Windows v1.5.4
+
+- 下载中断后的每次重试都写进日志：单线程「下载中断，第 3/12 次重试：原因」，多线程「分片 5 传输中断，第 2/3 次重试：原因」
+- 进度卡状态文字在重试期间显示「重试中 3/12」，不用翻日志也能看出正在重试第几次
+- 下载结束或失败后多一行汇总：「本次下载过程中共重试 N 次」/「失败前共重试 N 次」
+- 重试耗尽时异常消息带次数，日志同时写入 %LOCALAPPDATA%\LaobaiSamloader\Logs\latest.log
 
 ### Windows v1.5.3
 
