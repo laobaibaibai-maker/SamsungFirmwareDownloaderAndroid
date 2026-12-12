@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.5.2",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.2.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.2/SamsungFirmwareDownloaderWindows-v1.5.2.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.2",
-  "notes": "- Layout reverted to the v1.3 skeleton: both cards use Dock.Fill again and the per-card scroll container is gone, so controls no longer overlap and the progress bar is no longer covered when the window is scaled.\n- The language/theme/about buttons in the header now sit in a table row, so they stay centred instead of dropping off the card edge at high scaling.\n- DPI scaling is now applied incrementally, so moving the window between monitors no longer compounds the scale factor.\n- Version v1.5.2."
+  "version": "v1.5.3",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.3.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.3/SamsungFirmwareDownloaderWindows-v1.5.3.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.3",
+  "notes": "- 窗口标题里的版本号改为跟随程序内部版本常量生成，不再硬编码，以后升版本不会再出现标题与实际版本不一致。\n- 关于对话框的应用名与版本同样改为动态生成，英文界面下会正确显示英文名。\n- 其余功能与 v1.5.2 完全一致。"
 }
