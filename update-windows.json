@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.5.3",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.3.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.3/SamsungFirmwareDownloaderWindows-v1.5.3.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.3",
-  "notes": "- 窗口标题里的版本号改为跟随程序内部版本常量生成，不再硬编码，以后升版本不会再出现标题与实际版本不一致。\n- 关于对话框的应用名与版本同样改为动态生成，英文界面下会正确显示英文名。\n- 其余功能与 v1.5.2 完全一致。"
+  "version": "v1.5.4",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.4.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.4/SamsungFirmwareDownloaderWindows-v1.5.4.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.4",
+  "notes": "- 下载中断后的每次重试都会写进日志：单线程「下载中断，第 3/12 次重试：原因」，多线程「分片 5 传输中断，第 2/3 次重试：原因」。\n- 进度卡状态文字在重试期间显示「重试中 3/12」。\n- 下载结束或失败后显示「本次下载过程中共重试 N 次」/「失败前共重试 N 次」。\n- 重试耗尽时异常消息带次数：「下载反复中断，已重试 12 次仍失败：…」。"
 }
