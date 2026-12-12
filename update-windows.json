@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.5.1",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.1.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.1/SamsungFirmwareDownloaderWindows-v1.5.1.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.1",
-  "notes": "- Fixed the 1px dark line around the window edge (Windows 11 DWM border drawn with the system theme; it looked heavier with multiple windows open).\n- The border colour now follows the window background, and the title bar follows the dark theme.\n- High-DPI rendering is native (PerMonitorV2), so text and controls are no longer bitmap-stretched.\n- The progress bar no longer collapses into a dot at low progress and is no longer clipped by its card."
+  "version": "v1.5.2",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.2.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.2/SamsungFirmwareDownloaderWindows-v1.5.2.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.2",
+  "notes": "- Layout reverted to the v1.3 skeleton: both cards use Dock.Fill again and the per-card scroll container is gone, so controls no longer overlap and the progress bar is no longer covered when the window is scaled.\n- The language/theme/about buttons in the header now sit in a table row, so they stay centred instead of dropping off the card edge at high scaling.\n- DPI scaling is now applied incrementally, so moving the window between monitors no longer compounds the scale factor.\n- Version v1.5.2."
 }
