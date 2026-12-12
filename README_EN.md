@@ -75,7 +75,7 @@ Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/Sams
 | Platform | File | Size |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.2.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.3.exe` | 2.4 MB |
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -101,6 +101,11 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - New versions found by the monitor now fetch firmware details up front
 - Added BIT detection, shown in the history list
 - Added a downgrade-possible indicator for each build
+
+### Windows v1.5.3
+
+- The version in the window title is now generated from the app version constant instead of being hard-coded, so it can no longer drift from the real version
+- The about dialog builds its app name and version the same way, and shows the English name in the English UI
 
 ### Windows v1.5.2
 
