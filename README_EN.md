@@ -75,7 +75,7 @@ Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/Sams
 | Platform | File | Size |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.4.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.5.exe` | 2.4 MB |
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -101,6 +101,15 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - New versions found by the monitor now fetch firmware details up front
 - Added BIT detection, shown in the history list
 - Added a downgrade-possible indicator for each build
+
+### Windows v1.5.5
+
+- HTTP 403 after a network switch now refreshes credentials and retries automatically; 401 and 403 are both treated as expired auth, so clearing cache or restarting is no longer needed
+- Multi-thread part retries 3 -> 8, and finished bytes are kept for Range resume instead of deleting the part
+- Concurrent 401/403 triggers a single nonce refresh; other threads reuse the new credentials
+- Failure across several parts is reported as a readable reason instead of "one or more errors occurred"
+- Download timeouts relaxed to 60 s / 120 s
+- Logs are split into daily files under Logs\yyyy-MM-dd.log, kept 30 days with automatic cleanup, 5 MB per day
 
 ### Windows v1.5.4
 
