@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.5.4",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.4.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.4/SamsungFirmwareDownloaderWindows-v1.5.4.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.4",
-  "notes": "- 下载中断后的每次重试都会写进日志：单线程「下载中断，第 3/12 次重试：原因」，多线程「分片 5 传输中断，第 2/3 次重试：原因」。\n- 进度卡状态文字在重试期间显示「重试中 3/12」。\n- 下载结束或失败后显示「本次下载过程中共重试 N 次」/「失败前共重试 N 次」。\n- 重试耗尽时异常消息带次数：「下载反复中断，已重试 12 次仍失败：…」。"
+  "version": "v1.5.5",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.5.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.5/SamsungFirmwareDownloaderWindows-v1.5.5.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.5",
+  "notes": "- 断网/换网后 403 自动恢复：401/403 都视为凭据失效，自动刷新 nonce/session 后重试，不再需要清缓存重启。\n- 多线程分片重试 3 → 8 次，失败保留已写分片按 Range 续传，不整片重下。\n- 并发 401/403 只刷新一次凭据（修复 3 秒节流挡住其他线程）。\n- 多分片失败合并为可读原因，不再显示「发生一个或多个错误」。\n- 下载超时放宽到 60s/120s。\n- 日志按天分文件，保留 30 天自动清理，单天上限 5MB。"
 }
