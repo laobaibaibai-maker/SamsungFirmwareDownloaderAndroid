@@ -75,7 +75,7 @@ Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/Sams
 | Platform | File | Size |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.5.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.6.exe` | 2.4 MB |
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -101,6 +101,12 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - New versions found by the monitor now fetch firmware details up front
 - Added BIT detection, shown in the history list
 - Added a downgrade-possible indicator for each build
+
+### Windows v1.5.6
+
+- Added Copy Log / Clear Log / Clear Cache buttons above the log panel (they were defined before but never added to the UI)
+- Clear Log empties the log box and today's log file
+- Clear Cache removes the legacy latest.log, old Backend folder, old settings backups and temp files; downloaded firmware, current settings, today's log and .parts resume chunks are kept
 
 ### Windows v1.5.5
 
