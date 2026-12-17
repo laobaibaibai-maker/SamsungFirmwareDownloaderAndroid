@@ -75,7 +75,7 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.4.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.5.exe` | 2.4 MB |
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -101,6 +101,15 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
 - 加入版本 BIT 检测，历史版本显示对应 BIT
 - 加入版本可否降级判断，辅助判断历史固件可刷性
+
+### Windows v1.5.5
+
+- 断网、换网后遇到 403 自动刷新凭据重试，不再需要清缓存或重启：401 和 403 都视为凭据失效
+- 多线程分片重试次数 3 → 8，失败保留已写分片按 Range 续传，不整片丢弃重下
+- 并发 401/403 只发一次 nonce 请求，其余线程直接用新凭据
+- 多个分片同时失败时合并为可读错误原因，不再只显示「发生一个或多个错误。」
+- 下载超时放宽到 60 秒 / 120 秒
+- 日志按天分文件 Logs\yyyy-MM-dd.log，保留 30 天、启动时自动清理过期文件，单天上限 5MB
 
 ### Windows v1.5.4
 
