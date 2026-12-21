@@ -8,11 +8,11 @@ Android 与 Windows 双端 · 免登录 · 不用开电脑也能给手机下固�
 
 **简体中文** · [English](README_EN.md)
 
-[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)&nbsp;[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#下载)&nbsp;[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#下载)&nbsp;[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#下载)
+Android 8.0+ · Windows 10 / 11 · APK 2.1 MB
 
 <br />
 
-[![下载 Android 版](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Android%20%E7%89%88-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk)&nbsp;&nbsp;[![下载 Windows 版](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe)
+<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk"><img src="docs/buttons/btn-android-zh.png" width="180" alt="下载 Android 版" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe"><img src="docs/buttons/btn-windows-zh.png" width="180" alt="下载 Windows 版" /></a>
 
 <p>
 <img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />

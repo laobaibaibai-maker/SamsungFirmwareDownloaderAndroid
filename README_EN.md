@@ -8,11 +8,11 @@ Android and Windows · no account needed · download firmware without a PC
 
 [简体中文](README.md) · **English**
 
-[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)&nbsp;[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)&nbsp;[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#download)&nbsp;[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#download)
+Android 8.0+ · Windows 10 / 11 · APK 2.1 MB
 
 <br />
 
-[![Download Android](https://img.shields.io/badge/Download%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk)&nbsp;&nbsp;[![Download Windows](https://img.shields.io/badge/Download%20Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe)
+<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk"><img src="docs/buttons/btn-android-en.png" width="180" alt="Download APK" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe"><img src="docs/buttons/btn-windows-en.png" width="180" alt="Download EXE" /></a>
 
 <p>
 <img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
