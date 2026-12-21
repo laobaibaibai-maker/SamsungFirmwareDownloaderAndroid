@@ -1,8 +1,8 @@
 {
   "platform": "windows",
-  "version": "v1.5.6",
-  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.6.exe",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.6/SamsungFirmwareDownloaderWindows-v1.5.6.exe",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.6",
-  "notes": "- 日志面板顶部新增「复制日志 / 清空日志 / 清除缓存」三个按钮（此前按钮虽已定义但从未加入界面，所以看不到）。\n- 「清空日志」清空当前日志框和当天日志文件。\n- 「清除缓存」确认后清理旧版遗留 latest.log、旧 Backend 目录、旧设置备份与临时文件，不动已下载固件、当前设置、当天日志和 .part 续传分片。"
+  "version": "v1.5.11",
+  "fileName": "SamsungFirmwareDownloaderWindows-v1.5.11.exe",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.11",
+  "notes": "- 修复 200% 等高分屏下控件重叠、进度条被遮、按钮被裁的问题：高 DPI 开关改为进程内直接启用，单 exe 不再需要也不生成 .exe.config\n- 窗口拉伸、最大化、还原时整个界面按比例缩放：字体、行高、间距、按钮和自绘圆角/进度条同步变化\n- 消除拉伸、最大化、还原时的闪烁：整窗双缓冲，重排期间冻结重绘后一次性刷新，最大化/还原即时重排\n- 弹窗按 DPI 缩放并裁剪进工作区；小屏/高缩放下窗口不再被 MinimumSize 顶出屏幕；圆角输入框内边距随 DPI/比例缩放\n- 保留 v1.5.6 起的日志面板三按钮、换网 403 自动恢复、分片续传、按天日志等功能"
 }
