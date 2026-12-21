@@ -75,7 +75,7 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.6.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.11.exe` | 2.4 MB |
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -101,6 +101,13 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - 监控到新版本后自动拉取固件详情，前台查看时直接展示完整信息
 - 加入版本 BIT 检测，历史版本显示对应 BIT
 - 加入版本可否降级判断，辅助判断历史固件可刷性
+
+### Windows v1.5.11
+
+- 修复 200% 等高分屏下控件重叠、进度条被遮、按钮被裁的问题：高 DPI 开关改为进程内直接启用，单 exe 不再需要也不生成 `.exe.config`，首次启动即按系统 DPI 正确缩放
+- 拉伸窗口、最大化、还原时整个界面按比例缩放：字体、行高、间距、按钮和自绘圆角/进度条一起变化，不再只有 Dock.Fill 区域被拉长
+- 消除拉伸、最大化、还原时的闪烁：整窗双缓冲；布局重排期间冻结重绘，结束后一次性刷新；最大化/还原即时重排，不再等防抖
+- 所有弹窗按 DPI 正确缩放并裁剪进屏幕工作区；小屏/高缩放下窗口不再被最小尺寸顶出屏幕；圆角输入框内边距与边框随 DPI 和窗口比例缩放
 
 ### Windows v1.5.6
 
