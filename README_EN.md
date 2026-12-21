@@ -75,7 +75,7 @@ Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/Sams
 | Platform | File | Size |
 | --- | --- | --- |
 | Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.6.exe` | 2.4 MB |
+| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.11.exe` | 2.4 MB |
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -101,6 +101,13 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - New versions found by the monitor now fetch firmware details up front
 - Added BIT detection, shown in the history list
 - Added a downgrade-possible indicator for each build
+
+### Windows v1.5.11
+
+- Fixed overlapping controls, a covered progress bar and clipped buttons on 200% displays: the high-DPI switches are now enabled in-process, so the single exe needs no `.exe.config` and scales correctly from the first launch
+- Resizing, maximising and restoring now scales the whole UI proportionally — fonts, row heights, spacing, buttons and custom-drawn corners / progress bar all follow instead of only the Dock.Fill areas stretching
+- Eliminated flicker while resizing, maximising and restoring: whole-window double buffering, repainting frozen during relayout and flushed once afterwards, and instant relayout on maximise/restore instead of waiting for the debounce
+- All dialogs scale with DPI and are clamped to the working area; high DPI / small screens no longer push the window off-screen through MinimumSize; rounded input padding and border scale with DPI and window zoom
 
 ### Windows v1.5.6
 
