@@ -8,10 +8,11 @@ Android and Windows · no account needed · download firmware without a PC
 
 [简体中文](README.md) · **English**
 
-[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#download)
-[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#download)
+[![Release](https://img.shields.io/github/v/release/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid?style=flat-square&color=1428A0)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)&nbsp;[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#download)&nbsp;[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#download)&nbsp;[![APK](https://img.shields.io/badge/APK-2.1%20MB-lightgrey?style=flat-square)](#download)
+
+<br />
+
+[![Download Android](https://img.shields.io/badge/Download%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk)&nbsp;&nbsp;[![Download Windows](https://img.shields.io/badge/Download%20Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe)
 
 <p>
 <img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
@@ -70,12 +71,12 @@ Same flow. Log on the left, download progress in the bottom-right corner; multi-
 
 ## Download
 
-Grab the latest build from [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases):
-
 | Platform | File | Size |
 | --- | --- | --- |
-| Android 8.0+ | `SamsungFirmwareDownloaderAndroid-v0.1.5.apk` | 2.1 MB |
-| Windows 10 / 11 | `SamsungFirmwareDownloaderWindows-v1.5.11.exe` | 2.4 MB |
+| Android 8.0+ | [SamsungFirmwareDownloaderAndroid-v0.1.5.apk](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk) | 2.1 MB |
+| Windows 10 / 11 | [SamsungFirmwareDownloaderWindows-v1.5.11.exe](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe) | 2.4 MB |
+
+Click a file name to download it directly. Every past build lives in [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases); the Latest tag there tracks the Windows build only, and the newest Android package is under [v0.1.5](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.5).
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
