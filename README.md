@@ -8,11 +8,11 @@ Android 与 Windows 双端 · 免登录 · 不用开电脑也能给手机下固�
 
 **简体中文** · [English](README_EN.md)
 
-Android 8.0+ · Windows 10 / 11 · APK 2.1 MB
+Android 8.0+ · Windows 10 / 11 · APK 3.0 MB
 
 <br />
 
-<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk"><img src="docs/buttons/btn-android-zh.png" width="180" alt="下载 Android 版" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe"><img src="docs/buttons/btn-windows-zh.png" width="180" alt="下载 Windows 版" /></a>
+<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.6"><img src="docs/buttons/btn-android-zh.png" width="180" alt="下载 Android 版" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.11"><img src="docs/buttons/btn-windows-zh.png" width="180" alt="下载 Windows 版" /></a>
 
 <p>
 <img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
@@ -73,10 +73,10 @@ Android 版装在手机上，随时随地能下，不用守着一台开着的电
 
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
-| Android 8.0+ | [SamsungFirmwareDownloaderAndroid-v0.1.5.apk](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk) | 2.1 MB |
+| Android 8.0+ | [SamsungFirmwareDownloaderAndroid-v0.1.6.apk](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.6/SamsungFirmwareDownloaderAndroid-v0.1.6.apk) | 3.0 MB |
 | Windows 10 / 11 | [SamsungFirmwareDownloaderWindows-v1.5.11.exe](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe) | 2.4 MB |
 
-点文件名直接下载。全部历史版本在 [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)；那边的 Latest 标签只跟 Windows 版走，Android 最新包在 [v0.1.5](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.5)。
+点文件名直接下载。全部历史版本在 [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases)；那边的 Latest 标签只跟 Windows 版走，Android 最新包在 [v0.1.6](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.6)。
 
 Android 装的时候需要允许「安装未知来源应用」。Windows 版依赖 .NET Framework 4.8，Win10/11 一般自带。
 
@@ -88,6 +88,14 @@ Android 装的时候需要允许「安装未知来源应用」。Windows 版依�
 - **应用内更新**：读取本仓库的 `update-android.json` 和 `update-windows.json`，发现新版会引导到 Releases 手动下载安装（系统不允许静默安装）。
 
 ## 更新记录
+
+### Android v0.1.6
+
+- 首页调整为先检查更新、再下载固件，并新增型号和地区联想。
+- 收藏星标移入型号输入框，顶部可打开收藏列表；保留固件更新提醒。
+- 新增可拖动的下载浮窗，支持三种样式和实时速度曲线。
+- 修复通知栏取消下载后浮窗状态不同步，以及展开固件更新日志后底部按钮显示不全的问题。
+- 重构提取页面，优化固件镜像提取进度和结果展示。
 
 ### Android v0.1.5
 
