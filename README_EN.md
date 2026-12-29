@@ -8,11 +8,11 @@ Android and Windows · no account needed · download firmware without a PC
 
 [简体中文](README.md) · **English**
 
-Android 8.0+ · Windows 10 / 11 · APK 2.1 MB
+Android 8.0+ · Windows 10 / 11 · APK 3.0 MB
 
 <br />
 
-<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk"><img src="docs/buttons/btn-android-en.png" width="180" alt="Download APK" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe"><img src="docs/buttons/btn-windows-en.png" width="180" alt="Download EXE" /></a>
+<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.6"><img src="docs/buttons/btn-android-en.png" width="180" alt="Download APK" /></a>&nbsp;&nbsp;<a href="https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/windows-v1.5.11"><img src="docs/buttons/btn-windows-en.png" width="180" alt="Download EXE" /></a>
 
 <p>
 <img src="docs/screenshots/android-home.png" width="18%" />&nbsp;<img src="docs/screenshots/android-download.png" width="18%" />&nbsp;<img src="docs/screenshots/android-info.png" width="18%" />&nbsp;<img src="docs/screenshots/android-history.png" width="18%" />&nbsp;<img src="docs/screenshots/android-about.png" width="18%" />
@@ -73,10 +73,10 @@ Same flow. Log on the left, download progress in the bottom-right corner; multi-
 
 | Platform | File | Size |
 | --- | --- | --- |
-| Android 8.0+ | [SamsungFirmwareDownloaderAndroid-v0.1.5.apk](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk) | 2.1 MB |
+| Android 8.0+ | [SamsungFirmwareDownloaderAndroid-v0.1.6.apk](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.6/SamsungFirmwareDownloaderAndroid-v0.1.6.apk) | 3.0 MB |
 | Windows 10 / 11 | [SamsungFirmwareDownloaderWindows-v1.5.11.exe](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/windows-v1.5.11/SamsungFirmwareDownloaderWindows-v1.5.11.exe) | 2.4 MB |
 
-Click a file name to download it directly. Every past build lives in [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases); the Latest tag there tracks the Windows build only, and the newest Android package is under [v0.1.5](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.5).
+Click a file name to download it directly. Every past build lives in [Releases](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases); the Latest tag there tracks the Windows build only, and the newest Android package is under [v0.1.6](https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.6).
 
 On Android you'll need to allow installing from unknown sources. The Windows build targets .NET Framework 4.8, which ships with Windows 10/11 by default.
 
@@ -88,6 +88,14 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 - **In-app updates** read `update-android.json` and `update-windows.json` from this repository and send you to Releases. Neither platform allows silent installation, so you confirm the install yourself.
 
 ## Changelog
+
+### Android v0.1.6
+
+- Reordered home actions and added model and region suggestions.
+- Moved the favorites star into the model field and the list into the header.
+- Added a draggable download panel with three styles and a live speed chart.
+- Fixed notification cancellation sync and a clipped button in firmware details.
+- Reworked extraction and improved progress and result display.
 
 ### Android v0.1.5
 
