@@ -91,11 +91,13 @@ On Android you'll need to allow installing from unknown sources. The Windows bui
 
 ### Android v0.1.6
 
-- Reordered home actions and added model and region suggestions.
-- Moved the favorites star into the model field and the list into the header.
-- Added a draggable download panel with three styles and a live speed chart.
-- Fixed notification cancellation sync and a clipped button in firmware details.
-- Reworked extraction and improved progress and result display.
+- **Firmware image extraction**: The new Extract tab exports images such as `boot.img`, `init_boot.img`, and `super.img` from online or local firmware, depending on what the firmware contains. It can export `super.img` as a file but does not unpack its internal dynamic partitions.
+- **Firmware packages and individual files**: Supports `AP`, `BL`, `CP`, `HOME_CSC`, and `CSC`. Export the whole `tar.md5`, or search, select individual files, or select all. Local sources include firmware ZIPs, individual `tar.md5` packages, and images. Add multiple local files at once and remove them individually.
+- **Extraction progress and output**: Choose an output directory, check available space before extraction, and view or cancel package listing. Results show the exported files, total size, and elapsed time, with a shortcut to the output folder. Online extraction reads only the necessary ranges when the format allows it; some compressed packages still require sequential reading.
+- **Bottom navigation**: A floating glass bar with Home, Extract, Settings, and About tabs adapts to light and dark themes.
+- **Home and favorites**: Check for updates before downloading; the download button highlights when a downloadable version is found. Version history and firmware details sit side by side. Tap inline model and region suggestions to fill them in, use the yellow star to save a favorite, and open the favorites list from the header. Firmware update reminders remain available.
+- **Download panel**: A draggable in-app panel replaces the duplicate home progress bar. It opens expanded, collapses or expands with a tap on its title, and plots live download speed. Preview and switch between Frosted Widget, Neon HUD, and Aurora styles in Settings.
+- **Reliability**: Fixed the download panel lingering after cancellation from a notification and the bottom button being clipped when the firmware changelog was expanded. Interrupted decryption can resume where supported, without downloading a fully downloaded package again.
 
 ### Android v0.1.5
 
