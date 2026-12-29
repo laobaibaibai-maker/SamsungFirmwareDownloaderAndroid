@@ -1,8 +1,8 @@
 {
   "platform": "android",
-  "version": "v0.1.5",
-  "fileName": "SamsungFirmwareDownloaderAndroid-v0.1.5.apk",
-  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.5/SamsungFirmwareDownloaderAndroid-v0.1.5.apk",
-  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.5",
-  "notes": "- 增加下载预计剩余时间，主界面与通知同步显示。\n- 修复重复下载任务及 Activity 重建后的状态恢复。\n- 下载完全使用 SAF，移除所有文件访问权限。\n- 加强暂停、断点续传和解密临时文件清理。\n- 修复安卓端误识别 PC 版更新的问题。"
+  "version": "v0.1.6",
+  "fileName": "SamsungFirmwareDownloaderAndroid-v0.1.6.apk",
+  "downloadUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/download/v0.1.6/SamsungFirmwareDownloaderAndroid-v0.1.6.apk",
+  "releaseUrl": "https://github.com/laobaibaibai-maker/SamsungFirmwareDownloaderAndroid/releases/tag/v0.1.6",
+  "notes": "- 首页调整为先检查更新、再下载固件，并新增型号和地区联想。\n- 收藏星标移入型号输入框，顶部可打开收藏列表；保留固件更新提醒。\n- 新增可拖动的下载浮窗，支持三种样式和实时速度曲线。\n- 修复通知栏取消下载后浮窗状态不同步，以及展开固件更新日志后底部按钮显示不全的问题。\n- 重构提取页面，优化固件镜像提取进度和结果展示。"
 }
